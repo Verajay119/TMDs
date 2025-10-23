@@ -1,0 +1,55 @@
+# generated using pymatgen
+data_ReS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.39950398
+_cell_length_b   6.50330123
+_cell_length_c   13.38363219
+_cell_angle_alpha   74.88380548
+_cell_angle_beta   76.99372998
+_cell_angle_gamma   61.10291391
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ReS2
+_chemical_formula_sum   'Re8 S16'
+_cell_volume   467.52991356
+_cell_formula_units_Z   8
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Re4+  4.0
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Re4+  Re0  1  0.81179443  0.68835529  0.24591645  1
+  Re4+  Re1  1  0.68651911  0.30935835  0.25336418  1
+  Re4+  Re2  1  0.23791434  0.71247894  0.24866740  1
+  Re4+  Re3  1  0.31348089  0.69064165  0.74663582  1
+  Re4+  Re4  1  0.18820557  0.31164471  0.75408355  1
+  Re4+  Re5  1  0.73960550  0.71476254  0.74939054  1
+  Re4+  Re6  1  0.26039450  0.28523746  0.25060946  1
+  Re4+  Re7  1  0.76208566  0.28752106  0.75133260  1
+  S2-  S8  1  0.09110093  0.13219588  0.15732994  1
+  S2-  S9  1  0.40051432  0.34787754  0.87170112  1
+  S2-  S10  1  0.63018619  0.10894148  0.14445242  1
+  S2-  S11  1  0.86099678  0.38537917  0.88570891  1
+  S2-  S12  1  0.64068340  0.61687555  0.61495772  1
+  S2-  S13  1  0.86807674  0.88882445  0.35485787  1
+  S2-  S14  1  0.36981381  0.89105852  0.85554758  1
+  S2-  S15  1  0.13192326  0.11117555  0.64514213  1
+  S2-  S16  1  0.89883840  0.34562404  0.37104586  1
+  S2-  S17  1  0.40719242  0.86553650  0.34195826  1
+  S2-  S18  1  0.90889907  0.86780412  0.84267006  1
+  S2-  S19  1  0.59280758  0.13446350  0.65804174  1
+  S2-  S20  1  0.13900322  0.61462083  0.11429109  1
+  S2-  S21  1  0.35931660  0.38312445  0.38504228  1
+  S2-  S22  1  0.59948568  0.65212246  0.12829888  1
+  S2-  S23  1  0.10116160  0.65437596  0.62895414  1

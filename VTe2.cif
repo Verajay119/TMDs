@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_VTe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   14.60544843
+_cell_length_b   3.80841082
+_cell_length_c   9.26882990
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   109.43522216
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   VTe2
+_chemical_formula_sum   'V6 Te12'
+_cell_volume   486.18741425
+_cell_formula_units_Z   6
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  V4+  4.0
+  Te2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  V4+  V0  1  0.00000000  0.00000000  0.00000000  1
+  V4+  V1  1  0.14705128  0.50000000  0.30445707  1
+  V4+  V2  1  0.35294872  0.00000000  0.69554293  1
+  V4+  V3  1  0.50000000  0.50000000  0.00000000  1
+  V4+  V4  1  0.64705128  0.00000000  0.30445707  1
+  V4+  V5  1  0.85294872  0.50000000  0.69554293  1
+  Te2-  Te6  1  0.14067365  0.50000000  0.02068205  1
+  Te2-  Te7  1  0.35932635  0.00000000  0.97931795  1
+  Te2-  Te8  1  0.29230872  0.00000000  0.37733110  1
+  Te2-  Te9  1  0.20769128  0.50000000  0.62266890  1
+  Te2-  Te10  1  0.48397628  0.50000000  0.69795406  1
+  Te2-  Te11  1  0.01602372  0.00000000  0.30204594  1
+  Te2-  Te12  1  0.64067365  0.00000000  0.02068205  1
+  Te2-  Te13  1  0.85932635  0.50000000  0.97931795  1
+  Te2-  Te14  1  0.79230872  0.50000000  0.37733110  1
+  Te2-  Te15  1  0.70769128  0.00000000  0.62266890  1
+  Te2-  Te16  1  0.98397628  0.00000000  0.69795406  1
+  Te2-  Te17  1  0.51602372  0.50000000  0.30204594  1
